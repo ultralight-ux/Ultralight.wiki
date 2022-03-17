@@ -1,6 +1,13 @@
 # Ultralight
 
-__Welcome to the Ultralight Universal SDK!__
+# Getting the Latest SDK
+
+You can get the latest SDK for each platform via the following links:
+
+ * [Windows       | x64](https://bit.ly/3CQMqqX)
+ * [Linux         | x64](https://ultralight-sdk.sfo2.cdn.digitaloceanspaces.com/ultralight-sdk-latest-linux-x64.7z)
+ * [macOS         | x64](https://ultralight-sdk.sfo2.cdn.digitaloceanspaces.com/ultralight-sdk-latest-mac-x64.7z)
+
 
 This package contains everything you need to start building cross-platform HTML apps.
 
