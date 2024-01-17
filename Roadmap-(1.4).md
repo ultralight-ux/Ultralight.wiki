@@ -1,18 +1,24 @@
-## Major Goals:
+## High-Level Goals:
 
-* __Integrate Latest WebKit Updates__
+Here's a breakdown of the major goals for the final 1.4 release:
+
+* __~~Integrate Latest WebKit Updates~~__
 * __ARM64 Platform Support__
+    * ~~macOS ARM64~~
+    * Linux ARM64
 * __CSS Spec Improvements__
-    * CSS Filters
-    * CSS Blend-Mode
+    * ~~CSS Filters~~
+    * ~~CSS Blend-Mode~~
+    * CSS Backdrop-Filter
 * __Platform Improvements__
-    * Custom Allocator
-    * File Downloads
+    * ~~Custom Allocator~~
+    * ~~File Downloads~~
+    * ~~Thread Management~~
     * Network Filtering
-    * Thread Management
 * __Security Improvements__
     * Process Isolation / Async API
 * __Performance Improvements__
     * Hybrid Compositor (CPU and GPU)
+    * Rework GPU Pipeline
 * __Bindings Improvements__
     * Multi-Language Bindings via Async API
