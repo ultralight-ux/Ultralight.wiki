@@ -6,7 +6,9 @@ Here's a breakdown of the major goals for the final 1.4 release:
 * __ARM64 Platform Support__
     * ~~Platform: macOS ARM64~~
     * Platform: Linux ARM64
-* [Remote (RPC) API (for multi-process and multi-language bindings)](https://github.com/ultralight-ux/Ultralight/issues/279)
+* [Remote (RPC) API](https://github.com/ultralight-ux/Ultralight/issues/279)
+    * Multi-Process Rendering
+    * Multi-Language Binding
 * __CSS Spec Improvements__
     * ~~[CSS Filters](https://developer.mozilla.org/en-US/docs/Web/CSS/filter)~~
     * ~~[CSS Mix Blend Mode](https://developer.mozilla.org/en-US/docs/Web/CSS/mix-blend-mode)~~
