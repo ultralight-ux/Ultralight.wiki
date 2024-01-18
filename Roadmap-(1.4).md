@@ -16,9 +16,9 @@ Here's a breakdown of the major goals for the final 1.4 release:
     * ~~Thread Management~~
     * Network Filtering
 * __Security Improvements__
-    * Process Isolation / Async API
+    * Process Isolation / Remote API
 * __Performance Improvements__
     * Hybrid Compositor (CPU and GPU)
     * Rework GPU Pipeline
 * __Bindings Improvements__
-    * Multi-Language Bindings via Async API
+    * Multi-Language Bindings via Remote API
