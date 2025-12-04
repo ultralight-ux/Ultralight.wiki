@@ -1,4 +1,3 @@
-# Supported Web Features
 
 > **Note:** This document is current as of Ultralight v1.4.1.
 
