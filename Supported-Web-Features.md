@@ -47,17 +47,18 @@ Ultralight supports the majority of modern HTML5, CSS3, and JavaScript features 
 - `contenteditable` attribute
 
 ### CSS
-- Flexbox
+- CSS Filter Effects Module Level 1 and 2 (`filter: blur(5px)`, `backdrop-filter`, etc.)
+- CSS `mask-image`
 - CSS Grid & Subgrid
 - CSS Custom Properties (variables)
 - CSS Transforms (2D / affine only)
 - CSS Transitions & Animations
+- Flexbox
 - `@supports` queries
 - `@media` queries
 - `:has()` selector
 - Container Queries
 - `aspect-ratio`
-- `backdrop-filter`
 - `box-shadow`
 - Linear gradients (`linear-gradient`)
 - Radial gradients (`radial-gradient`)
